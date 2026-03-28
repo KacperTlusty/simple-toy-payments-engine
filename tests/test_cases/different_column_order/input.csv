@@ -1,0 +1,6 @@
+client, amount, tx, type
+1, 1.0, 1, deposit
+2, 2.0, 2, deposit
+1, 2.0, 3, deposit
+1, 1.5, 4, withdrawal
+2, 3.0, 5, withdrawal
